@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Your Name | Portfolio</title>
+<meta name="description" content="Personal portfolio, projects and technical blog.">
+
+<meta property="og:title" content="Your Name">
+<meta property="og:description" content="Developer, creator and problem solver.">
+<meta property="og:type" content="website">
+
+<style>
+:root{
+    --bg:#ffffff;
+    --card:#f5f7fa;
+    --text:#222;
+    --accent:#2563eb;
+    --muted:#6b7280;
+    --shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+[data-theme="dark"]{
+    --bg:#0f172a;
+    --card:#1e293b;
+    --text:#f8fafc;
+    --accent:#60a5fa;
+    --muted:#94a3b8;
+    --shadow:0 10px 30px rgba(0,0,0,.4);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: Inter, Segoe UI, Arial, sans-serif;
+    background:var(--bg);
+    color:var(--text);
+    transition:.3s ease;
+}
+
+.container{
+    width:min(1100px,90%);
+    margin:auto;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    backdrop-filter:blur(12px);
+    background:rgba(255,255,255,.8);
+    border-bottom:1px solid rgba(0,0,0,.08);
+    z-index:100;
+}
+
+[data-theme="dark"] nav{
+    background:rgba(15,23,42,.8);
+}
+
+.nav-inner{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:1rem 0;
+}
+
+.logo{
+    font-size:1.4rem;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    gap:1.5rem;
+    align-items:center;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:var(--text);
+}
+
+.theme-btn{
+    cursor:pointer;
+    border:none;
+    padding:.5rem .8rem;
+    border-radius:8px;
+    background:var(--accent);
+    color:white;
+}
+
+.hero{
+    min-height:85vh;
+    display:flex;
+    align-items:center;
+}
+
+.hero-content{
+    max-width:700px;
+}
+
+.hero h1{
+    font-size:clamp(3rem,8vw,5rem);
+    line-height:1;
+    margin-bottom:1rem;
+}
+
+.hero p{
+    font-size:1.2rem;
+    color:var(--muted);
+    margin-bottom:2rem;
+}
+
+.cta{
+    display:flex;
+    gap:1rem;
+    flex-wrap:wrap;
+}
+
+.btn{
+    padding:.9rem 1.4rem;
+    border-radius:10px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.btn-primary{
+    background:var(--accent);
+    color:white;
+}
+
+.btn-secondary{
+    border:2px solid var(--accent);
+    color:var(--accent);
+}
+
+section{
+    padding:5rem 0;
+}
+
+.section-title{
+    font-size:2rem;
+    margin-bottom:2rem;
+}
+
+.about p{
+    max-width:800px;
+    color:var(--muted);
+    line-height:1.8;
+}
+
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:1rem;
+}
+
+.skill{
+    background:var(--card);
+    padding:.8rem 1rem;
+    border-radius:999px;
+}
+
+.project-grid{
+    display:grid;
+    gap:1.5rem;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+}
+
+.card{
+    background:var(--card);
+    padding:1.5rem;
+    border-radius:16px;
+    box-shadow:var(--shadow);
+}
+
+.card h3{
+    margin-bottom:1rem;
+}
+
+.card p{
+    color:var(--muted);
+    margin-bottom:1rem;
+}
+
+.card a{
+    color:var(--accent);
+    text-decoration:none;
+}
+
+.contact{
+    text-align:center;
+}
+
+.contact-links{
+    display:flex;
+    gap:1rem;
+    justify-content:center;
+    flex-wrap:wrap;
+    margin-top:2rem;
+}
+
+footer{
+    text-align:center;
+    padding:3rem 0;
+    color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="container nav-inner">
+    <div class="logo">YourName</div>
+
+    <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button class="theme-btn" onclick="toggleTheme()">🌙</button>
+    </div>
+</div>
+</nav>
+
+<header class="hero container">
+    <div class="hero-content">
+        <h1>Hi, I'm Your Name</h1>
+
+        <p>
+            Software developer, builder and lifelong learner.
+            I create applications, automate workflows and explore
+            emerging technologies.
+        </p>
+
+        <div class="cta">
+            <a href="#projects" class="btn btn-primary">
+                View Projects
+            </a>
+
+            <a href="https://github.com/yourusername"
+               class="btn btn-secondary"
+               target="_blank">
+                GitHub
+            </a>
+        </div>
+    </div>
+</header>
+
+<section id="about">
+<div class="container about">
+    <h2 class="section-title">About</h2>
+
+    <p>
+        Replace this text with your own biography.
+        Explain who you are, what technologies you enjoy,
+        your career background, and what you're currently
+        building or learning.
+    </p>
+</div>
+</section>
+
+<section id="skills">
+<div class="container">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="skills">
+        <div class="skill">JavaScript</div>
+        <div class="skill">TypeScript</div>
+        <div class="skill">Python</div>
+        <div class="skill">C#</div>
+        <div class="skill">Azure</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Docker</div>
+        <div class="skill">AI / LLMs</div>
+    </div>
+</div>
+</section>
+
+<section id="projects">
+<div class="container">
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-grid">
+
+        <div class="card">
+            <h3>Project One</h3>
+
+            <p>
+                Brief description of the project,
+                technologies used and outcome.
+            </p>
+
+            <a href="#">
+                View Project →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Project Two</h3>
+
+            <p>
+                Brief description of the project,
+                technologies used and outcome.
+            </p>
+
+            <a href="#">
+                View Project →
+            </a>
+        </div>
+
+        <div class="card">
+            <h3>Project Three</h3>
+
+            <p>
+                Brief description of the project,
+                technologies used and outcome.
+            </p>
+
+            <a href="#">
+                View Project →
+            </a>
+        </div>
+
+    </div>
+</div>
+</section>
+
+<section id="contact">
+<div class="container contact">
+    <h2 class="section-title">Contact</h2>
+
+    <p>
+        Let's connect and build something interesting.
+    </p>
+
+    <div class="contact-links">
+        <a href="mailto:you@example.com">Email</a>
+        <a href="https://github.com/yourusername">GitHub</a>
+        <a href="https://linkedin.com/in/yourusername">LinkedIn</a>
+    </div>
+</div>
+</section>
+
+<footer>
+    © 2026 Your Name • Built with GitHub Pages
+</footer>
+
+<script>
+const theme = localStorage.getItem("theme");
+
+if(theme){
+    document.documentElement.setAttribute("data-theme", theme);
+}
+
+function toggleTheme(){
+    const current =
+        document.documentElement.getAttribute("data-theme");
+
+    const next =
+        current === "dark" ? "light" : "dark";
+
+    document.documentElement.setAttribute("data-theme", next);
+    localStorage.setItem("theme", next);
+}
+</script>
+
+</body>
+</html>
